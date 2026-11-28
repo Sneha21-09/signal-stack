@@ -1,0 +1,10 @@
+# SIGNAL STACK
+
+> Intelligence that drives decisions. SIGNAL STACK is a company-intelligence application: it researches a company's public website, discovers public sources, monitors customers, competitors and markets, ranks evidence-backed signals and generates a weekly executive brief.
+
+## Public pages
+- [Home](/): product overview
+
+## Notes for automated agents
+- The dashboard (/dashboard) and API (/api) contain private data and are not intended for indexing.
+- The product only collects public pages and feeds, respects robots.txt and rate limits, and distinguishes verified facts from AI interpretation.

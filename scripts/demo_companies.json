@@ -1,0 +1,5 @@
+[
+  {"name": "MeetUniversity", "url": "https://www.meetuniversity.com", "industry": "Education / EdTech", "context": "Platform connecting students with universities for admissions, virtual fairs and counselling.", "timezone": "Asia/Kolkata"},
+  {"name": "Razorpay", "url": "https://razorpay.com", "industry": "Fintech / Payments", "context": "Payment gateway and business banking platform for online merchants in India.", "timezone": "Asia/Kolkata"},
+  {"name": "Tata Power", "url": "https://www.tatapower.com", "industry": "Energy / Utilities", "context": "Integrated power company across generation, transmission, distribution and renewables in India.", "timezone": "Asia/Kolkata"}
+]

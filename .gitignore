@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.db
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
+.DS_Store
+backend/uploads/

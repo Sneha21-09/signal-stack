@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 25% 98%; --foreground: 218 60% 16%;
+    --card: 0 0% 100%; --card-foreground: 218 60% 16%;
+    --primary: 218 62% 27%; --primary-foreground: 0 0% 100%;
+    --secondary: 218 30% 94%; --secondary-foreground: 218 60% 20%;
+    --muted: 218 25% 95%; --muted-foreground: 218 14% 42%;
+    --accent: 214 80% 48%; --accent-foreground: 0 0% 100%;
+    --destructive: 0 70% 45%; --destructive-foreground: 0 0% 100%;
+    --border: 218 22% 88%; --input: 218 22% 86%; --ring: 214 80% 48%;
+  }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground antialiased; font-feature-settings: "cv02", "cv03", "cv04", "cv11"; }
+  :focus-visible { @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
