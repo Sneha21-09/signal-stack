@@ -59,7 +59,7 @@ function Body({ company }: { company: Company }) {
       <ErrorNote error={err} />
       {company.bootstrap_status === "running" && <Notice tone="blue">Researching {company.name}: {company.bootstrap_message}…</Notice>}
       {company.bootstrap_status !== "running" && company.bootstrap_message && <Notice>{company.bootstrap_message}</Notice>}
-      {loading ? <Skeleton className="h-48" /> : !data ? (error && <Empty title="No profile yet" hint="Run research to read the public website, or write the profile by hand." action={<Button onClick={research} disabled={busy}>{busy && <Spinner />} Research website</Button>} />) : (
+      {loading ? <Skeleton className="h-48" /> : !data ? (Boolean(error) && <Empty title="No profile yet" hint="Run research to read the public website, or write the profile by hand." action={<Button onClick={research} disabled={busy}>{busy && <Spinner />} Research website</Button>} />) : (
         <Card>
           <CardHeader className="flex-row items-center justify-between"><CardTitle>Profile <Badge className="ml-2" tone={data.generated_by.startsWith("heuristic") ? "amber" : "blue"}>{data.generated_by || "manual"}</Badge></CardTitle>
             <div className="flex gap-2"><Button size="sm" variant="outline" onClick={research} disabled={busy}>{busy && <Spinner />} Re-research</Button><Button size="sm" onClick={() => (edit ? save() : setEdit(true))} disabled={busy}>{edit ? "Save" : "Edit"}</Button>{edit && <Button size="sm" variant="ghost" onClick={() => setEdit(false)}>Cancel</Button>}</div></CardHeader>
